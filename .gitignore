@@ -8,3 +8,6 @@ runs/
 checkpoints/
 *.pt
 *.safetensors
+
+experiments/002/check-*/
+experiments/002/train-*/
