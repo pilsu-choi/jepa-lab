@@ -1,0 +1,17 @@
+---
+type: index
+title: JEPA Lab 연구 위키
+description: 연구 기록과 재현 자료
+tags: [jepa, index]
+timestamp: 2026-12-15T12:48:50Z
+---
+
+# JEPA Lab 연구 위키
+
+[작업 기록](log.md) · [연구 목표](../README.md) · [작업 지침](../AGENTS.md)
+
+- [연구 결정](decisions/index.md) · [연구 목표와 검증 순서](decisions/2026-12-15-goals.md)
+- [개념](concepts/index.md) · [분산과 유효 랭크](concepts/2026-12-15-rank.md)
+- [실험](experiments/index.md) · [실험 001 · 등속 운동](experiments/2026-12-15-001.md)
+- [실행 절차](runbooks/index.md) · [실험 001 재실행](runbooks/2026-12-15-pilot.md)
+- [배운 점](lessons/index.md) · [위치 점수의 한계](lessons/2026-12-15-motion.md)
