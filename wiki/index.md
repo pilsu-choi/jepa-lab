@@ -22,3 +22,4 @@ timestamp: 2026-12-15T12:48:50Z
 - [실험 004 결과](experiments/2026-12-15-004-results.md) · [연구 실행기](runbooks/2026-12-15-research-step.md)
 - [005 학습 경과](experiments/2026-12-15-005.md) · [006 백색화](experiments/2026-12-15-006.md) · [007 손실 항 분리](experiments/2026-12-15-007.md) · [008 주성분](experiments/2026-12-15-008.md)
 - [009–013 · 속도 판독과 다음 위치 예측](experiments/2026-12-15-009-013.md)
+- [014–018 · 예측기와 물리 좌표의 연결](experiments/2026-12-15-014-018.md)
