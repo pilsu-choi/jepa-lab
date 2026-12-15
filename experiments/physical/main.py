@@ -137,6 +137,10 @@ if __name__ == "__main__":
     start = time.monotonic()
     emit(status="env", commit=sys.argv[1], gpu=torch.cuda.get_device_name(),
          torch=str(torch.__version__), cuda=torch.version.cuda)
-    assert sys.argv[2] == "014-017"
-    validate()
+    if sys.argv[2] == "018":
+        from objective import run
+        run()
+    else:
+        assert sys.argv[2] == "014-017"
+        validate()
     emit(status="end", seconds=time.monotonic()-start)
