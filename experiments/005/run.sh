@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 id=${1:-005}
-[[ "$id" =~ ^00[5-7]$ ]] || exit 2
+[[ "$id" =~ ^00[57]$ ]] || exit 2
 git diff --quiet HEAD -- experiments || exit 1
 commit=$(git rev-parse HEAD)
 out=$(mktemp -d "experiments/$id/run-XXXXXXXX")
