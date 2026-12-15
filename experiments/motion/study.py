@@ -106,7 +106,10 @@ if __name__ == "__main__":
     start = time.monotonic()
     emit(status="env",commit=sys.argv[1],experiment=sys.argv[2],gpu=torch.cuda.get_device_name(),
          torch=str(torch.__version__),cuda=torch.version.cuda)
-    assert sys.argv[2] == "019-021"
-    for seed,name,net,_ in models():
-        train(net,seed,name)
+    if sys.argv[2] == "019-021":
+        for seed,name,net,_ in models():
+            train(net,seed,name)
+    else:
+        from evaluate import run
+        run(sys.argv[2])
     emit(status="end",seconds=time.monotonic()-start)
