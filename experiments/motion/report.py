@@ -32,7 +32,7 @@ def load(path):
             assert r["fit"] != r["test"]
             assert shared.setdefault((key[0],s),(r["fit"],r["test"])) == (r["fit"],r["test"])
             assert shared.setdefault((key[0],s,key[1],family),r["hold3"]) == r["hold3"]
-    expected = {"019-021":{"train"}, "022":{"constant"},
+    expected = {"019-021":{"train"}, "022":{"constant"}, "022b":{"constant"},
                 "023":{"free","acceleration","gravity","wall","wall_free"}}[exp]
     assert set(groups) == {(e,n,m) for e in expected for n in NAMES for m in MODES}
     assert all(sorted(g)==list(SEEDS) for g in groups.values())

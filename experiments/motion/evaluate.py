@@ -49,12 +49,19 @@ def metrics(hold, preds, future):
         l,r = truth.chunk(2)
         result[f"pred{k}"] = rmse(pred,truth)
         result[f"hold{k}"] = rmse(hold,truth)
+        mid = ((a+b)-(l+r))/2
+        motion = ((a-b)-(l-r))/2
+        center_mse = mid.square().sum(1).mean()
+        motion_mse = motion.square().sum(1).mean()
+        torch.testing.assert_close(center_mse+motion_mse, (pred-truth).square().sum(1).mean())
+        result[f"center{k}"] = float(center_mse)
+        result[f"motion{k}"] = float(motion_mse)
         result[f"branch{k}"] = score((a-b)/2,(l-r)/2)
     return result
 
 
-def constant(seed):
-    x,_,p,_,v = make_data(seed,91)
+def constant(seed, split=91):
+    x,_,p,_,v = make_data(seed,split)
     return {"constant":(x,[p+k*v for k in (1,2,3)])}
 
 
@@ -65,9 +72,9 @@ def run(stage):
                  if r["status"] == "done"}
     assert len(manifest) == 150
     for seed,name,net,_ in models():
-        fit = make_data(seed,90)
-        if stage == "022":
-            tests = constant(seed)
+        fit = make_data(seed,93 if stage == "022b" else 90)
+        if stage in ("022","022b"):
+            tests = constant(seed,94 if stage == "022b" else 91)
         else:
             from physics import scenarios
             tests = scenarios(seed)
