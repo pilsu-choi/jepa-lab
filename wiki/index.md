@@ -15,3 +15,4 @@ timestamp: 2026-12-15T12:48:50Z
 - [실험](experiments/index.md) · [실험 001 · 등속 운동](experiments/2026-12-15-001.md)
 - [실행 절차](runbooks/index.md) · [실험 001 재실행](runbooks/2026-12-15-pilot.md)
 - [배운 점](lessons/index.md) · [위치 점수의 한계](lessons/2026-12-15-motion.md)
+- [문헌과 연구 도구](literature/index.md) · [연구 원칙과 스킬](../RESEARCH.md)
