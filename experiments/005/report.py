@@ -48,3 +48,22 @@ if __name__ == "__main__":
         for s in base:
             print(s, next((step for (_, step), g in groups.items()
                            if g[s]["nonlinear"] <= base[s]["nonlinear"]/2), None))
+    if ("raw", 300) in groups:
+        assert set(groups) == {(m, s) for m in ("raw", "zca") for s in (0, 25, 300)}
+        diff(groups["zca", 300], groups["raw", 300])
+        diff(groups["zca", 300], groups["zca", 0])
+    if ("both", 300) in groups:
+        names = ("both", "variance", "prediction")
+        assert len(groups) == 12
+        for step in (0, 25, 300):
+            for seed in groups["both", step]:
+                rows = [groups[m, step][seed] for m in names]
+                assert len({row["inputs"] for row in rows}) == 1
+                if step == 0:
+                    for metric in metrics:
+                        assert len({row[metric] for row in rows}) == 1
+        for name in names:
+            print(name, "ZCA minus original")
+            diff(groups[name+"-zca", 300], groups[name, 300])
+        for metric in ("nonlinear", "top2"):
+            diff(groups["variance", 25], groups["prediction", 25], metric)
