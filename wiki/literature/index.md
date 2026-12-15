@@ -10,3 +10,4 @@ timestamp: 2026-12-15T12:54:36Z
 
 - [AI 연구 지침 비교](2026-12-15-research-guidance.md)
 - [위키 홈](../index.md)
+- [JEPA 연구 계보와 속도 학습](2026-12-15-jepa-survey.md)
