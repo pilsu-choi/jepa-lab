@@ -6,6 +6,10 @@
 
 [JEPA 연구 계보](wiki/literature/2026-12-15-jepa-survey.md) · [실험 002 계획](wiki/experiments/2026-12-15-002-plan.md)
 
+## 실험 004 · 평가기 표본 수
+
+적합 표본을 2,048쌍에서 8,192쌍으로 늘리자 초기화 CNN과 JEPA의 속도 R² 격차가 다섯 시드 모두 커졌다. [실험 결과](wiki/experiments/2026-12-15-004-results.md) · [연구 실행기](wiki/runbooks/2026-12-15-research-step.md)
+
 ## 실험 003 · 속도 판독 비교
 
 지도 CNN의 직접 출력 R²는 0.897이었다. 같은 CNN 구조에서 릿지로 읽은 속도 R²는 지도학습 0.880, JEPA 0.034였다. [사전 계획](wiki/experiments/2026-12-15-003-plan.md) · [결과와 한계](wiki/experiments/2026-12-15-003-results.md) · [원자료](experiments/003/events.jsonl) · `python3 experiments/003/report.py`

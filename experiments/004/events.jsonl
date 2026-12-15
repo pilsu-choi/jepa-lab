@@ -1,0 +1,52 @@
+{"status": "env", "commit": "18cfc79324cb031bb67b7657702e7c5cea203982", "torch": "2.14.0a0+b2c75dd062.nv26.09", "cuda": "13.4", "gpu": "NVIDIA GB10"}
+{"status": "data", "seed": 20, "hashes": ["dbd790d6b5a4281cf1627d77a75afc3d03a32aa422cd63d7577b0ede72255135", "b395cbc7781ef5ad92f79de6e221093bd80feef105b955b6adc93f0c0a9e19fc", "7c26c6b9dcac7cba12e46a0c475488bf4b035d6c1b44ec58369cd9bca5e97417"]}
+{"status": "done", "seed": 20, "task": "random", "pairs": 512, "dev": {"channel": -0.09543877840042114, "global": -0.08889347314834595}, "selected": "global", "r2": -0.08718997240066528}
+{"status": "done", "seed": 20, "task": "random", "pairs": 2048, "dev": {"channel": 0.21477514505386353, "global": 0.2150278091430664}, "selected": "global", "r2": 0.20983770489692688}
+{"status": "done", "seed": 20, "task": "random", "pairs": 8192, "dev": {"channel": 0.24444785714149475, "global": 0.24471724033355713}, "selected": "global", "r2": 0.24801167845726013}
+{"status": "done", "seed": 20, "task": "jepa", "pairs": 512, "dev": {"channel": 0.043297141790390015, "global": 0.04020044207572937}, "selected": "channel", "r2": 0.04723063111305237}
+{"status": "done", "seed": 20, "task": "jepa", "pairs": 2048, "dev": {"channel": 0.05660790205001831, "global": 0.05147436261177063}, "selected": "channel", "r2": 0.05834829807281494}
+{"status": "done", "seed": 20, "task": "jepa", "pairs": 8192, "dev": {"channel": 0.057831138372421265, "global": 0.04830941557884216}, "selected": "channel", "r2": 0.056965798139572144}
+{"status": "done", "seed": 20, "task": "supervised", "pairs": 512, "dev": {"channel": 0.8933062553405762, "global": 0.8934797048568726}, "selected": "global", "r2": 0.8954424858093262}
+{"status": "done", "seed": 20, "task": "supervised", "pairs": 2048, "dev": {"channel": 0.8942248821258545, "global": 0.894275963306427}, "selected": "global", "r2": 0.896578311920166}
+{"status": "done", "seed": 20, "task": "supervised", "pairs": 8192, "dev": {"channel": 0.8960490226745605, "global": 0.8960844278335571}, "selected": "global", "r2": 0.898094654083252}
+{"status": "data", "seed": 21, "hashes": ["7cf8505a6c415184cbdfe4f42708c7dfd18a2f0fe8b16de0d6667171816f0f9a", "ef6e6fe47eb9f61cbbd5173f83ce8d8690c21441b068e8c44f6a7375ad920c8a", "99043ffda3e6808e030a300f98649d8f35fa3cc20c1e4f2eb3450b19c0fb1354"]}
+{"status": "done", "seed": 21, "task": "random", "pairs": 512, "dev": {"channel": -0.153711199760437, "global": -0.13890540599822998}, "selected": "global", "r2": -0.1445801854133606}
+{"status": "done", "seed": 21, "task": "random", "pairs": 2048, "dev": {"channel": 0.1353754997253418, "global": 0.13588082790374756}, "selected": "global", "r2": 0.140505850315094}
+{"status": "done", "seed": 21, "task": "random", "pairs": 8192, "dev": {"channel": 0.15175992250442505, "global": 0.15160676836967468}, "selected": "channel", "r2": 0.15686771273612976}
+{"status": "done", "seed": 21, "task": "jepa", "pairs": 512, "dev": {"channel": 0.02569490671157837, "global": 0.024318993091583252}, "selected": "channel", "r2": 0.024434179067611694}
+{"status": "done", "seed": 21, "task": "jepa", "pairs": 2048, "dev": {"channel": 0.026744991540908813, "global": 0.02530696988105774}, "selected": "channel", "r2": 0.026181191205978394}
+{"status": "done", "seed": 21, "task": "jepa", "pairs": 8192, "dev": {"channel": 0.024037450551986694, "global": 0.019479751586914062}, "selected": "channel", "r2": 0.02104884386062622}
+{"status": "done", "seed": 21, "task": "supervised", "pairs": 512, "dev": {"channel": 0.9026079177856445, "global": 0.9026663303375244}, "selected": "global", "r2": 0.900879979133606}
+{"status": "done", "seed": 21, "task": "supervised", "pairs": 2048, "dev": {"channel": 0.9065252542495728, "global": 0.9067091941833496}, "selected": "global", "r2": 0.905509352684021}
+{"status": "done", "seed": 21, "task": "supervised", "pairs": 8192, "dev": {"channel": 0.9065881967544556, "global": 0.9066173434257507}, "selected": "global", "r2": 0.9056147336959839}
+{"status": "data", "seed": 22, "hashes": ["bd943f5334095b73c35279165c6377194c59391b38d7a7eed5807fc0033b0081", "f2ab8cf2ea9a9b21cea17532e7120125adead9536efc79c85c6141c0e136483c", "4e8d1063103e43e906e8a48c1126561d6579868b3b072000422dca2773e87073"]}
+{"status": "done", "seed": 22, "task": "random", "pairs": 512, "dev": {"channel": -0.04956120252609253, "global": -0.04666793346405029}, "selected": "global", "r2": -0.0772365927696228}
+{"status": "done", "seed": 22, "task": "random", "pairs": 2048, "dev": {"channel": 0.20541927218437195, "global": 0.2071807086467743}, "selected": "global", "r2": 0.19451603293418884}
+{"status": "done", "seed": 22, "task": "random", "pairs": 8192, "dev": {"channel": 0.22833913564682007, "global": 0.22891950607299805}, "selected": "global", "r2": 0.22178995609283447}
+{"status": "done", "seed": 22, "task": "jepa", "pairs": 512, "dev": {"channel": 0.024894148111343384, "global": 0.02475196123123169}, "selected": "channel", "r2": 0.02087104320526123}
+{"status": "done", "seed": 22, "task": "jepa", "pairs": 2048, "dev": {"channel": 0.030347079038619995, "global": 0.030113905668258667}, "selected": "channel", "r2": 0.026387035846710205}
+{"status": "done", "seed": 22, "task": "jepa", "pairs": 8192, "dev": {"channel": 0.02762112021446228, "global": 0.027478694915771484}, "selected": "channel", "r2": 0.02447912096977234}
+{"status": "done", "seed": 22, "task": "supervised", "pairs": 512, "dev": {"channel": 0.8986201286315918, "global": 0.8987680673599243}, "selected": "global", "r2": 0.902522623538971}
+{"status": "done", "seed": 22, "task": "supervised", "pairs": 2048, "dev": {"channel": 0.9016749858856201, "global": 0.9016439914703369}, "selected": "channel", "r2": 0.9047853350639343}
+{"status": "done", "seed": 22, "task": "supervised", "pairs": 8192, "dev": {"channel": 0.9042613506317139, "global": 0.9041650295257568}, "selected": "channel", "r2": 0.9072263240814209}
+{"status": "data", "seed": 23, "hashes": ["30c539eb77594f33115f5d3f465ae1fb919523b6f2223f81eb1d70e7e7498bd2", "427e18f7dea5fea4ca0b3fad3533c7aa003a51581c292cb3ee46a10af107a436", "f31dc1f0cbbc6fed96c970d95948996ce4d9ccb6b4dfd4c1eefe92a06aea7afc"]}
+{"status": "done", "seed": 23, "task": "random", "pairs": 512, "dev": {"channel": -0.11316919326782227, "global": -0.10564529895782471}, "selected": "global", "r2": -0.148484468460083}
+{"status": "done", "seed": 23, "task": "random", "pairs": 2048, "dev": {"channel": 0.19323498010635376, "global": 0.193744957447052}, "selected": "global", "r2": 0.15584948658943176}
+{"status": "done", "seed": 23, "task": "random", "pairs": 8192, "dev": {"channel": 0.2122195065021515, "global": 0.21330443024635315}, "selected": "global", "r2": 0.19029903411865234}
+{"status": "done", "seed": 23, "task": "jepa", "pairs": 512, "dev": {"channel": 0.024255603551864624, "global": 0.0230083167552948}, "selected": "channel", "r2": 0.024501889944076538}
+{"status": "done", "seed": 23, "task": "jepa", "pairs": 2048, "dev": {"channel": 0.02671515941619873, "global": 0.025948435068130493}, "selected": "channel", "r2": 0.026831865310668945}
+{"status": "done", "seed": 23, "task": "jepa", "pairs": 8192, "dev": {"channel": 0.024624377489089966, "global": 0.023340672254562378}, "selected": "channel", "r2": 0.023007184267044067}
+{"status": "done", "seed": 23, "task": "supervised", "pairs": 512, "dev": {"channel": 0.8927156925201416, "global": 0.8927878141403198}, "selected": "global", "r2": 0.8939000368118286}
+{"status": "done", "seed": 23, "task": "supervised", "pairs": 2048, "dev": {"channel": 0.8962056040763855, "global": 0.8958332538604736}, "selected": "channel", "r2": 0.8967223167419434}
+{"status": "done", "seed": 23, "task": "supervised", "pairs": 8192, "dev": {"channel": 0.8979021310806274, "global": 0.8979378342628479}, "selected": "global", "r2": 0.898094117641449}
+{"status": "data", "seed": 24, "hashes": ["85631c65d93578d074167a22a0d9506d411eb28da16d14c2c977827c8cf72f86", "acfbfc1eec5978af0096e2b6f5fc15e4ccac1cb30a07dc8c678412cb671a8918", "f9509943d1e5c646282d4e3b6202068e1db6c758240c44f61cad9fab2fc29d5f"]}
+{"status": "done", "seed": 24, "task": "random", "pairs": 512, "dev": {"channel": 0.043826401233673096, "global": 0.04203611612319946}, "selected": "channel", "r2": 0.03347432613372803}
+{"status": "done", "seed": 24, "task": "random", "pairs": 2048, "dev": {"channel": 0.2545599043369293, "global": 0.2545888125896454}, "selected": "global", "r2": 0.2626567482948303}
+{"status": "done", "seed": 24, "task": "random", "pairs": 8192, "dev": {"channel": 0.28360864520072937, "global": 0.2832967936992645}, "selected": "channel", "r2": 0.2917504608631134}
+{"status": "done", "seed": 24, "task": "jepa", "pairs": 512, "dev": {"channel": 0.025775671005249023, "global": 0.025193989276885986}, "selected": "channel", "r2": 0.018479913473129272}
+{"status": "done", "seed": 24, "task": "jepa", "pairs": 2048, "dev": {"channel": 0.02855086326599121, "global": 0.027141541242599487}, "selected": "channel", "r2": 0.022288739681243896}
+{"status": "done", "seed": 24, "task": "jepa", "pairs": 8192, "dev": {"channel": 0.029766738414764404, "global": 0.028548061847686768}, "selected": "channel", "r2": 0.023336410522460938}
+{"status": "done", "seed": 24, "task": "supervised", "pairs": 512, "dev": {"channel": 0.8978546857833862, "global": 0.8982851505279541}, "selected": "global", "r2": 0.8951044082641602}
+{"status": "done", "seed": 24, "task": "supervised", "pairs": 2048, "dev": {"channel": 0.9005621671676636, "global": 0.9011175632476807}, "selected": "global", "r2": 0.8982881903648376}
+{"status": "done", "seed": 24, "task": "supervised", "pairs": 8192, "dev": {"channel": 0.9029085040092468, "global": 0.9026006460189819}, "selected": "channel", "r2": 0.9001686573028564}
+{"status": "end", "seconds": 32.21396493399516}

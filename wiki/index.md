@@ -19,3 +19,4 @@ timestamp: 2026-12-15T12:48:50Z
 - [JEPA 연구 계보](literature/2026-12-15-jepa-survey.md) · [실험 002 계획](experiments/2026-12-15-002-plan.md)
 - [실험 002 결과 · 공유 잡음과 속도 판독](experiments/2026-12-15-002-results.md)
 - [실험 003 결과 · 속도 판독 비교](experiments/2026-12-15-003-results.md)
+- [실험 004 결과](experiments/2026-12-15-004-results.md) · [연구 실행기](runbooks/2026-12-15-research-step.md)
