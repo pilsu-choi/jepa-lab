@@ -90,7 +90,13 @@ if __name__ == "__main__":
     start = time.monotonic()
     emit(status="env",commit=sys.argv[1],experiment=sys.argv[2],gpu=torch.cuda.get_device_name(),
          torch=str(torch.__version__),cuda=torch.version.cuda)
-    assert sys.argv[2] == "024-026"
-    for seed,name,net,_ in models():
-        train_heads(seed,name,net,GRID,standard(seed))
+    if sys.argv[2] == "024-026":
+        for seed,name,net,_ in models():
+            train_heads(seed,name,net,GRID,standard(seed))
+    else:
+        assert sys.argv[2] == "027-028"
+        from generalize import fresh_models, scenarios
+        for seed,name,net in fresh_models(sys.argv[1]):
+            train_heads(seed,name,net,("1","2","3","adaptive"),
+                        {**standard(seed), **scenarios(seed)})
     emit(status="end",seconds=time.monotonic()-start)
