@@ -13,7 +13,8 @@ def table(path):
     names = {"009": "full drop_high drop_low random0 random1 random2",
              "010": "raw pca pca_white zca ridge",
              "011": "baseline weighted",
-             "012": "vicreg sigreg sadl"}
+             "012": "vicreg sigreg sadl",
+             "013": "baseline weighted vicreg sigreg sadl"}
     seeds = range(40, 45) if exp in ("009","010") else range(50, 55)
     splits = [e for e in events if e["status"] == "split"]
     assert [e["seed"] for e in splits] == list(seeds)
@@ -49,6 +50,13 @@ def report(path):
 
     for name in groups:
         show(name, values(name))
+    if exp == "013":
+        for name in groups:
+            for field in ("rmse", "persistence", "truth_static", "target_readout", "branch_r2"):
+                show(name+" "+field, values(name,field))
+            show(name+" gain", [a-b for a,b in zip(values(name,"persistence"),values(name,"rmse"))])
+        delta("baseline","weighted","rmse")
+        delta("sigreg","sadl","rmse")
     if exp in ("011", "012"):
         for s in range(50,55):
             assert len({(g[s]["inputs"],g[s]["initial"]) for g in groups.values()}) == 1
@@ -58,6 +66,11 @@ def report(path):
         a,b = ("weighted","baseline") if exp == "011" else ("sadl","sigreg")
         delta(a,b)
         delta(a,b,"zca")
+    if exp == "012":
+        _, ref = table(Path(path).with_name("011.jsonl"))
+        for s in range(50, 55):
+            for field in ("inputs","initial"):
+                assert ref["baseline"][s][field] == groups["sigreg"][s][field]
     if exp == "009":
         delta("full","drop_low")
         delta("full","drop_high")
