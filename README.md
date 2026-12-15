@@ -6,6 +6,10 @@
 
 [JEPA 연구 계보](wiki/literature/2026-12-15-jepa-survey.md) · [실험 002 계획](wiki/experiments/2026-12-15-002-plan.md)
 
+## 실험 003 · 속도 판독 비교
+
+지도 CNN의 직접 출력 R²는 0.897이었다. 같은 CNN 구조에서 릿지로 읽은 속도 R²는 지도학습 0.880, JEPA 0.034였다. [사전 계획](wiki/experiments/2026-12-15-003-plan.md) · [결과와 한계](wiki/experiments/2026-12-15-003-results.md) · [원자료](experiments/003/events.jsonl) · `python3 experiments/003/report.py`
+
 ## 실험 002 · 공유 잡음과 속도 판독
 
 5개 시드에서 배경 재렌더링에 따른 속도 R² 차이는 평균 −0.000747이었다. 3개 상승, 2개 하락으로 판단을 유보했다. [결과와 재현 방법](wiki/experiments/2026-12-15-002-results.md) · [원자료](experiments/002/events.jsonl) · `python3 experiments/002/report.py`
