@@ -58,7 +58,7 @@ def save(net, head, opt, seed, step, name):
     return hashlib.sha256(blob).hexdigest()
 
 
-def train(seed, fit, test, name="baseline", steps=STEPS, extra=None):
+def train(seed, fit, test, name="baseline", steps=STEPS, objective="both", post=None):
     torch.manual_seed(seed)
     net = encoder("cnn").cuda()
     head = nn.Sequential(nn.Linear(32, 64), nn.GELU(), nn.Linear(64, 32)).cuda()
@@ -80,10 +80,12 @@ def train(seed, fit, test, name="baseline", steps=STEPS, extra=None):
         z = net(x)
         with torch.no_grad():
             target = net(y)
-        loss = (head(z)-target).square().mean() + (.5-(z.var(0)+1e-4).sqrt()).relu().mean()
-        if extra:
-            loss = loss + extra(z)
+        mse = (head(z)-target).square().mean()
+        penalty = (.5-(z.var(0)+1e-4).sqrt()).relu().mean()
+        loss = {"both": mse + penalty, "prediction": mse, "variance": penalty}[objective]
         update(opt, loss)
+    if post:
+        post(net, seed, name, fit, test)
     return hashes.hexdigest()
 
 

@@ -1,0 +1,37 @@
+{"status": "env", "commit": "e4c5db6737a45c838662ea2cfb414417ab65dfa8", "gpu": "NVIDIA GB10", "torch": "2.14.0a0+b2c75dd062.nv26.09", "cuda": "13.4"}
+{"status": "split", "seed": 30, "hashes": ["45c75728160618e45d889ce467e1a38ab64508d8db99593f970e3ec678039fc9", "4aff7887caa7ea773c3355f78161ab22fd4ec80cda9e8afddea65515889b843b"]}
+{"status": "done", "seed": 30, "step": 0, "name": "raw", "linear": 0.03641912341117859, "nonlinear": 0.21894145011901855}
+{"status": "done", "seed": 30, "step": 0, "name": "zca", "linear": 0.03641456365585327, "nonlinear": 0.2062356173992157}
+{"status": "done", "seed": 30, "step": 25, "name": "raw", "linear": 0.027828902006149292, "nonlinear": 0.021325796842575073}
+{"status": "done", "seed": 30, "step": 25, "name": "zca", "linear": 0.027824044227600098, "nonlinear": 0.06099510192871094}
+{"status": "done", "seed": 30, "step": 300, "name": "raw", "linear": 0.030829578638076782, "nonlinear": 0.0138702392578125}
+{"status": "done", "seed": 30, "step": 300, "name": "zca", "linear": 0.03204885125160217, "nonlinear": 0.0993109941482544}
+{"status": "split", "seed": 31, "hashes": ["81b0267ce9205a046c4fa5257c3486c1cfb9a5bd4ed393407fa225cc2ed85504", "320f63047e76277158c4ccb4f5911ab4217a57e8091bb3e317bf142b68c5e8d0"]}
+{"status": "done", "seed": 31, "step": 0, "name": "raw", "linear": 0.025525003671646118, "nonlinear": 0.17187976837158203}
+{"status": "done", "seed": 31, "step": 0, "name": "zca", "linear": 0.025522708892822266, "nonlinear": 0.17021697759628296}
+{"status": "done", "seed": 31, "step": 25, "name": "raw", "linear": 0.024360209703445435, "nonlinear": 0.019492745399475098}
+{"status": "done", "seed": 31, "step": 25, "name": "zca", "linear": 0.03292566537857056, "nonlinear": 0.11176601052284241}
+{"status": "done", "seed": 31, "step": 300, "name": "raw", "linear": 0.02553921937942505, "nonlinear": 0.017942607402801514}
+{"status": "done", "seed": 31, "step": 300, "name": "zca", "linear": 0.02703171968460083, "nonlinear": 0.1273411512374878}
+{"status": "split", "seed": 32, "hashes": ["30028cd7176bca86085f002d075af9605b22a11da62106b90f71d9f56b7ad758", "4cfc9b548c4e249700aeb9d69036eadd29d6fc169d604140d4307ce5f994636e"]}
+{"status": "done", "seed": 32, "step": 0, "name": "raw", "linear": 0.01690661907196045, "nonlinear": 0.11874905228614807}
+{"status": "done", "seed": 32, "step": 0, "name": "zca", "linear": 0.016905993223190308, "nonlinear": 0.11949184536933899}
+{"status": "done", "seed": 32, "step": 25, "name": "raw", "linear": 0.019172221422195435, "nonlinear": 0.015739113092422485}
+{"status": "done", "seed": 32, "step": 25, "name": "zca", "linear": 0.024585813283920288, "nonlinear": 0.11564818024635315}
+{"status": "done", "seed": 32, "step": 300, "name": "raw", "linear": 0.015175193548202515, "nonlinear": 0.014628082513809204}
+{"status": "done", "seed": 32, "step": 300, "name": "zca", "linear": 0.02409544587135315, "nonlinear": 0.15224209427833557}
+{"status": "split", "seed": 33, "hashes": ["71fbc3dda80b2a18daea9db7b63e00f303edbca73e5b36e6197c5b477f681245", "b34fa548f78f7b8e807c117dd0c5ceaa705137884892ee4441f9830fb3094a27"]}
+{"status": "done", "seed": 33, "step": 0, "name": "raw", "linear": 0.023570001125335693, "nonlinear": 0.1851174533367157}
+{"status": "done", "seed": 33, "step": 0, "name": "zca", "linear": 0.02356696128845215, "nonlinear": 0.16799110174179077}
+{"status": "done", "seed": 33, "step": 25, "name": "raw", "linear": 0.023937255144119263, "nonlinear": 0.005733698606491089}
+{"status": "done", "seed": 33, "step": 25, "name": "zca", "linear": 0.027662426233291626, "nonlinear": 0.07473227381706238}
+{"status": "done", "seed": 33, "step": 300, "name": "raw", "linear": 0.03077685832977295, "nonlinear": 0.018689483404159546}
+{"status": "done", "seed": 33, "step": 300, "name": "zca", "linear": 0.03910914063453674, "nonlinear": 0.17600983381271362}
+{"status": "split", "seed": 34, "hashes": ["0e775b6b1b88248e28cfcc9066512b193b1f9a84bd7b99032d7dcd2bdc9cd73f", "ec199d93ca36deb37ef543eaf55643a25359f98f16909c0e7073ab2e4ae77ec1"]}
+{"status": "done", "seed": 34, "step": 0, "name": "raw", "linear": 0.0204104483127594, "nonlinear": 0.13188284635543823}
+{"status": "done", "seed": 34, "step": 0, "name": "zca", "linear": 0.02040967345237732, "nonlinear": 0.13599026203155518}
+{"status": "done", "seed": 34, "step": 25, "name": "raw", "linear": 0.016658782958984375, "nonlinear": 0.011804252862930298}
+{"status": "done", "seed": 34, "step": 25, "name": "zca", "linear": 0.02080962061882019, "nonlinear": 0.11108449101448059}
+{"status": "done", "seed": 34, "step": 300, "name": "raw", "linear": 0.08648407459259033, "nonlinear": 0.13159394264221191}
+{"status": "done", "seed": 34, "step": 300, "name": "zca", "linear": 0.08676975965499878, "nonlinear": 0.2723879814147949}
+{"status": "end", "seconds": 13.236647148965858}

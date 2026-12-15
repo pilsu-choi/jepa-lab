@@ -8,22 +8,12 @@ from pathlib import Path
 import torch
 from base import digest, emit, split_data
 from previous import encoder
+from transform import whiten
 from dynamics import probe_scores
 
 manifest = {(r["seed"], r["step"]): r["sha256"] for r in
             map(json.loads, Path("experiments/005/events.jsonl").read_text().splitlines())
             if r["status"] == "done"}
-
-
-def whiten(x, y):
-    a = x.double()
-    mu = a.mean(0)
-    a = a - mu
-    cov = a.T @ a / (len(a)-1)
-    val, vec = torch.linalg.eigh(cov)
-    transform = (vec * (val.clamp_min(0)+1e-5*val.mean()).rsqrt()) @ vec.T
-    assert torch.isfinite(transform).all()
-    return (a @ transform).float(), ((y.double()-mu) @ transform).float()
 
 
 def main():
