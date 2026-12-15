@@ -55,6 +55,21 @@ def report(groups):
             if env == "constant":
                 for field in ("pred1","hold3","branch3"):
                     print(field, *(f"{st.mean(series(m,field)):.4f}" for m in MODES))
+            if env == "constant":
+                for m in ("residual","shuffle"):
+                    print("paired branch wins vs",m,sum(x>y for x,y in zip(
+                        series("paired","branch3"),series(m,"branch3"))))
+            if "center3" in groups[env,n,"paired"][50]:
+                for field in ("center3","motion3"):
+                    d = [x-y for x,y in zip(series("paired",field),series("residual",field))]
+                    print("paired-residual",field, st.mean(d),sum(x<0 for x in d))
+            for m in ("split","paired"):
+                gain = [h-p for h,p in zip(series(m,"hold3"),series(m))]
+                print(m, "hold gain", st.mean(gain), sum(x>0 for x in gain))
+            if env in ("gravity","acceleration","wall"):
+                ref = groups["wall_free" if env=="wall" else "free",n,"split"]
+                diff = [v-ref[s]["pred3"] for s,v in zip(SEEDS,series("split"))]
+                print("split vs free", st.mean(diff), sum(x>0 for x in diff))
             for a,b in (("shuffle","paired"),("residual","paired"),
                         ("residual","difference"),("masked","split")):
                 d = [x-y for x,y in zip(series(a),series(b))]
