@@ -28,6 +28,8 @@ def table(path):
         g = groups.setdefault(row["name"], {})
         assert row["seed"] not in g
         g[row["seed"]] = row
+    if exp == "013b":
+        names[exp] = names["013"]
     if exp in names:
         assert set(groups) == set(names[exp].split())
     assert all(sorted(g) == list(seeds) for g in groups.values())
@@ -50,6 +52,11 @@ def report(path):
 
     for name in groups:
         show(name, values(name))
+    if exp == "013b":
+        for name in groups:
+            for field in ("rmse","adjusted","control","latent_ratio"):
+                show(name+" "+field,values(name,field))
+            show(name+" gain", [a-b for a,b in zip(values(name,"control"),values(name,"adjusted"))])
     if exp == "013":
         for name in groups:
             for field in ("rmse", "persistence", "truth_static", "target_readout", "branch_r2"):

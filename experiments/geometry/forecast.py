@@ -35,7 +35,7 @@ def rmse(pred, truth):
 
 
 @torch.no_grad()
-def run():
+def run(diagnostic=False):
     manifest = {}
     for exp, folder in [("011", "run-011-XRiikPAz"), ("012","run-012-qmJNyddy")]:
         rows = map(json.loads, Path(f"experiments/geometry/{exp}.jsonl").read_text().splitlines())
@@ -44,7 +44,7 @@ def run():
                 s, name = r["seed"], r["name"]
                 manifest[s,name] = (f"/runs/{exp}/{folder}/{s}-{name}-300.pt", r["sha256"])
     for seed in range(50,55):
-        fit, test = [make_data(seed, i) for i in (71,72)]
+        fit, test = [make_data(seed, i) for i in ((73,74) if diagnostic else (71,72))]
         emit(status="split", seed=seed, hashes=[digest(d[0]) for d in (fit,test)])
         x, y, current, future, v = test
         for name in ("baseline","weighted","vicreg","sigreg","sadl"):
@@ -57,6 +57,21 @@ def run():
             decode = reader(net, fit)
             z = net(x)
             pred = decode(head(z))
+            if diagnostic:
+                # Offset from the calibration split only. Do not refit the reader.
+                fit_z = net(fit[0])
+                offset = (net(fit[1])-head(fit_z)).mean(0)
+                adjusted = decode(head(z)+offset)
+                target = net(y)
+                static = decode(z)
+                control = decode(z+(net(fit[1])-fit_z).mean(0))
+                emit(status="done", seed=seed, name=name,
+                     rmse=rmse(pred,future), persistence=rmse(static,future),
+                     adjusted=rmse(adjusted,future), control=rmse(control,future),
+                     latent_ratio=float((head(z)-target).square().mean() /
+                                        (z-target).square().mean()),
+                     r2=score(adjusted,future))
+                continue
             # Opposite velocities cancel error common to the two predicted positions.
             branch = (pred[:2048]-pred[2048:])/2
             emit(status="done", seed=seed, name=name,

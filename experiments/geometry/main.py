@@ -18,9 +18,9 @@ def run_fixed(seed, exp):
             weights = w.clone()
             weights[indices] = 0
             transforms[name] = u * weights
-    elif exp == "013":
+    elif exp in ("013", "013b"):
         from forecast import run
-        run()
+        run(exp == "013b")
     else:
         transforms = {"raw": torch.eye(32, device="cuda", dtype=u.dtype),
                       "pca": u, "pca_white": u*w, "zca": (u*w) @ u.T,
@@ -45,9 +45,9 @@ if __name__ == "__main__":
     elif exp in ("011", "012"):
         from learning import run
         run(exp, commit)
-    elif exp == "013":
+    elif exp in ("013", "013b"):
         from forecast import run
-        run()
+        run(exp == "013b")
     else:
         raise ValueError(exp)
     emit(status="end", seconds=time.monotonic()-start)
