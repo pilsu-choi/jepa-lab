@@ -1,0 +1,27 @@
+{"status": "env", "commit": "8fb091a7218cbbec97c3450280a94caff8e0e54e", "gpu": "NVIDIA GB10", "torch": "2.14.0a0+b2c75dd062.nv26.09", "cuda": "13.4"}
+{"status": "split", "seed": 40, "hashes": ["a0de8872605617418b8b8810695c53311ca8f33342006713d18648603c76200b", "0ca9157f53a8cfed77c2d05b647d3004003556dad315654eac31c7ae574507f3"]}
+{"status": "done", "seed": 40, "step": 0, "name": "low", "share": 0.2708997242873361, "linear": 0.006780743598937988, "nonlinear": 0.014889419078826904}
+{"status": "done", "seed": 40, "step": 0, "name": "high", "share": 0.2708997242873361, "linear": 0.0028480589389801025, "nonlinear": 0.08178016543388367}
+{"status": "done", "seed": 40, "step": 300, "name": "low", "share": 0.0002525020054368675, "linear": 0.006463348865509033, "nonlinear": 0.020336180925369263}
+{"status": "done", "seed": 40, "step": 300, "name": "high", "share": 0.0002525020054368675, "linear": 0.019425034523010254, "nonlinear": 0.05627301335334778}
+{"status": "split", "seed": 41, "hashes": ["d318109a9bdd4e53bca1903f66da331c8fcb5848099ccccd425beea1175ed4f7", "f06888d8b5d2c38c3b02c99bceec6aedfc991708b1b063b5447c96f204e2f895"]}
+{"status": "done", "seed": 41, "step": 0, "name": "low", "share": 0.2789448573340448, "linear": 0.00622326135635376, "nonlinear": 0.016032516956329346}
+{"status": "done", "seed": 41, "step": 0, "name": "high", "share": 0.2789448573340448, "linear": 0.0049821436405181885, "nonlinear": 0.06777089834213257}
+{"status": "done", "seed": 41, "step": 300, "name": "low", "share": 0.00023991876836942775, "linear": 0.030635476112365723, "nonlinear": 0.04971820116043091}
+{"status": "done", "seed": 41, "step": 300, "name": "high", "share": 0.00023991876836942775, "linear": 0.012528747320175171, "nonlinear": 0.07539206743240356}
+{"status": "split", "seed": 42, "hashes": ["579a533ad9d440923ebe0b4190af1fcb6e9d726751cfeb631813415060714565", "f2885fe3536fa51d0610ad602c32423472bb267f7dff7768c5fa5434eab1ef33"]}
+{"status": "done", "seed": 42, "step": 0, "name": "low", "share": 0.22918507043969197, "linear": 0.008399158716201782, "nonlinear": 0.010381728410720825}
+{"status": "done", "seed": 42, "step": 0, "name": "high", "share": 0.22918507043969197, "linear": 0.00656542181968689, "nonlinear": 0.05514487624168396}
+{"status": "done", "seed": 42, "step": 300, "name": "low", "share": 0.00017082690441049502, "linear": 0.033621251583099365, "nonlinear": 0.03589603304862976}
+{"status": "done", "seed": 42, "step": 300, "name": "high", "share": 0.00017082690441049502, "linear": 0.031731098890304565, "nonlinear": 0.05523005127906799}
+{"status": "split", "seed": 43, "hashes": ["23b9402b4e3976e91ff9c4ad1950a6a40d509827f07beb2e6eb00a0190b64eaa", "87ec2d97a3c1cdedae24711786c0faf41cd0bb1ca624bc8a719f441ca16363f0"]}
+{"status": "done", "seed": 43, "step": 0, "name": "low", "share": 0.2715217572086791, "linear": 0.008604884147644043, "nonlinear": 0.005965828895568848}
+{"status": "done", "seed": 43, "step": 0, "name": "high", "share": 0.2715217572086791, "linear": 0.007184743881225586, "nonlinear": 0.058608055114746094}
+{"status": "done", "seed": 43, "step": 300, "name": "low", "share": 0.00038984020219544384, "linear": 0.009253770112991333, "nonlinear": 0.0304071307182312}
+{"status": "done", "seed": 43, "step": 300, "name": "high", "share": 0.00038984020219544384, "linear": 0.022345542907714844, "nonlinear": 0.06472933292388916}
+{"status": "split", "seed": 44, "hashes": ["2eea1ea1c028559ba22044a76da3a8244bc4a9df3959f9af15731ae5b200b3fe", "298f74b81bfdcac6e19b23128a6ec2376c4419d0daa870ba0598371accf07dd2"]}
+{"status": "done", "seed": 44, "step": 0, "name": "low", "share": 0.22184141818247202, "linear": 0.003436952829360962, "nonlinear": 0.01873636245727539}
+{"status": "done", "seed": 44, "step": 0, "name": "high", "share": 0.22184141818247202, "linear": 0.010186165571212769, "nonlinear": 0.07330399751663208}
+{"status": "done", "seed": 44, "step": 300, "name": "low", "share": 1.0626635544325424e-05, "linear": 0.006493598222732544, "nonlinear": 0.00789991021156311}
+{"status": "done", "seed": 44, "step": 300, "name": "high", "share": 1.0626635544325424e-05, "linear": 0.01680779457092285, "nonlinear": 0.03502446413040161}
+{"status": "end", "seconds": 9.52368157391902}

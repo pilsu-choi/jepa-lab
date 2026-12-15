@@ -67,3 +67,10 @@ if __name__ == "__main__":
             diff(groups[name+"-zca", 300], groups[name, 300])
         for metric in ("nonlinear", "top2"):
             diff(groups["variance", 25], groups["prediction", 25], metric)
+    if ("low", 300) in groups:
+        assert len(groups) == 4
+        for step in (0, 300):
+            print(step, "low minus high")
+            low, high = groups["low", step], groups["high", step]
+            diff(low, high)
+            print("share", [r["share"] for r in low.values()])
