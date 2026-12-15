@@ -1,0 +1,32 @@
+{"status": "env", "commit": "8c180f0d0f8886973360c55c430aa40d4d3ae9d3", "exp": "010", "gpu": "NVIDIA GB10", "torch": "2.14.0a0+b2c75dd062.nv26.09", "cuda": "13.4"}
+{"status": "split", "seed": 40, "hashes": ["144b096f136cf08ceed6e5e39a9e8f5a5ebcb790e5c9667d2700e72114572d6e", "4a10c60c46ad63cedea6d6a5080e373c3997e813b35639286896c8c5af345353"]}
+{"status": "done", "seed": 40, "name": "raw", "r2": 0.022639423608779907, "removed": []}
+{"status": "done", "seed": 40, "name": "pca", "r2": 0.03653326630592346, "removed": []}
+{"status": "done", "seed": 40, "name": "pca_white", "r2": 0.11856532096862793, "removed": []}
+{"status": "done", "seed": 40, "name": "zca", "r2": 0.11965441703796387, "removed": []}
+{"status": "done", "seed": 40, "name": "ridge", "r2": 0.04698798060417175, "removed": []}
+{"status": "split", "seed": 41, "hashes": ["8cfb18e94930505e113c4e4302883ba53e98595943726f423df2f66c38acd709", "a3f7742f1562509b1c41c6cf37e01acc9095f629556b5369a9329c35ebdb361f"]}
+{"status": "done", "seed": 41, "name": "raw", "r2": 0.011081576347351074, "removed": []}
+{"status": "done", "seed": 41, "name": "pca", "r2": 0.04542049765586853, "removed": []}
+{"status": "done", "seed": 41, "name": "pca_white", "r2": 0.1636616587638855, "removed": []}
+{"status": "done", "seed": 41, "name": "zca", "r2": 0.161096453666687, "removed": []}
+{"status": "done", "seed": 41, "name": "ridge", "r2": 0.10526245832443237, "removed": []}
+{"status": "split", "seed": 42, "hashes": ["e0a85f631a466f8e2b1c322f97196d389103810c293901583079f96f7fba5835", "195ccfd7ced5ef395b2bbed8b4ce77b4fdbf84efeda234b58117f27c6dee887e"]}
+{"status": "done", "seed": 42, "name": "raw", "r2": 0.01657646894454956, "removed": []}
+{"status": "done", "seed": 42, "name": "pca", "r2": 0.058316171169281006, "removed": []}
+{"status": "done", "seed": 42, "name": "pca_white", "r2": 0.16767171025276184, "removed": []}
+{"status": "done", "seed": 42, "name": "zca", "r2": 0.1707497537136078, "removed": []}
+{"status": "done", "seed": 42, "name": "ridge", "r2": 0.09575149416923523, "removed": []}
+{"status": "split", "seed": 43, "hashes": ["7a10dc3609633129172f2df86663e7f0412ac73c82f564d1f3245d8b33dbb2b9", "cb43a07feae94b272608c6740c8c9e64070cafa7148019250a862639aa52b7cc"]}
+{"status": "done", "seed": 43, "name": "raw", "r2": 0.025220096111297607, "removed": []}
+{"status": "done", "seed": 43, "name": "pca", "r2": 0.03793773055076599, "removed": []}
+{"status": "done", "seed": 43, "name": "pca_white", "r2": 0.15716621279716492, "removed": []}
+{"status": "done", "seed": 43, "name": "zca", "r2": 0.1582792103290558, "removed": []}
+{"status": "done", "seed": 43, "name": "ridge", "r2": 0.07492423057556152, "removed": []}
+{"status": "split", "seed": 44, "hashes": ["d2231434ab552f71b935d9ba6cb1562c6c453ab5486a5e1bf0e3f26259171e14", "f1be370a6eb9a2eb42b0a0b74fdbb19826a4dd7a08652a047f5e04e12cf67530"]}
+{"status": "done", "seed": 44, "name": "raw", "r2": 0.023460447788238525, "removed": []}
+{"status": "done", "seed": 44, "name": "pca", "r2": 0.030605703592300415, "removed": []}
+{"status": "done", "seed": 44, "name": "pca_white", "r2": 0.03383287787437439, "removed": []}
+{"status": "done", "seed": 44, "name": "zca", "r2": 0.03737008571624756, "removed": []}
+{"status": "done", "seed": 44, "name": "ridge", "r2": 0.038187265396118164, "removed": []}
+{"status": "end", "seconds": 10.821313716936857}

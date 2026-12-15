@@ -36,7 +36,12 @@ if __name__ == "__main__":
     commit, exp = sys.argv[1:]
     emit(status="env", commit=commit, exp=exp, gpu=torch.cuda.get_device_name(),
          torch=str(torch.__version__), cuda=torch.version.cuda)
-    assert exp in ("009", "010")
-    for seed in range(40, 45):
-        run_fixed(seed, exp)
+    if exp in ("009", "010"):
+        for seed in range(40, 45):
+            run_fixed(seed, exp)
+    elif exp in ("011", "012"):
+        from learning import run
+        run(exp, commit)
+    else:
+        raise ValueError(exp)
     emit(status="end", seconds=time.monotonic()-start)
