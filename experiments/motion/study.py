@@ -8,7 +8,7 @@ import torch
 from torch import nn
 from base import sample, views, stream, digest, emit
 from previous import update
-from main import models
+from experiments.physical.main import models
 
 MODES = ("residual", "paired", "shuffle", "difference", "split", "masked")
 
