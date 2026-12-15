@@ -17,3 +17,4 @@ timestamp: 2026-12-15T12:48:50Z
 - [배운 점](lessons/index.md) · [위치 점수의 한계](lessons/2026-12-15-motion.md)
 - [문헌과 연구 도구](literature/index.md) · [연구 원칙과 스킬](../RESEARCH.md)
 - [JEPA 연구 계보](literature/2026-12-15-jepa-survey.md) · [실험 002 계획](experiments/2026-12-15-002-plan.md)
+- [실험 002 결과 · 공유 잡음과 속도 판독](experiments/2026-12-15-002-results.md)
