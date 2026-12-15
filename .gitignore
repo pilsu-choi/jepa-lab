@@ -11,3 +11,6 @@ checkpoints/
 
 experiments/002/check-*/
 experiments/002/train-*/
+
+experiments/003/check-*/
+experiments/003/train-*/
