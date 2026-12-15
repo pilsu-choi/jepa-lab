@@ -62,6 +62,9 @@ def train(seed, name, fit, test, commit, auxiliary=None):
 
 
 def run(exp, commit):
+    if exp == "012":
+        from regularizers import checks
+        checks()
     for seed in range(50, 55):
         fit, test = (split_data(seed, i) for i in (2, 4))
         emit(status="split", seed=seed, hashes=[digest(d[0]) for d in (fit,test)])
